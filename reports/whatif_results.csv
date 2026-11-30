@@ -1,0 +1,6 @@
+scenario,estimated_52wk_revenue,change_vs_current,change_pct,boot_p05,boot_p95,share_boot_positive
+Current split,92990694,0,0.0,0,0,0.0
+Move 50% of out-of-home to TV,94912781,1922087,2.07,1116876,4498448,1.0
+Move 50% of out-of-home to search,92993295,2601,0.0,-1087501,767816,0.46
+Move 50% of out-of-home to TV and search,94008086,1017392,1.09,383863,2414785,1.0
+Move 100% of out-of-home to TV and search,94787549,1796855,1.93,448600,4502547,0.99

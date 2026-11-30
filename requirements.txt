@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+statsmodels
+scikit-learn
+pyreadr
+requests
+python-dotenv
+jupyter
+streamlit
+plotly
